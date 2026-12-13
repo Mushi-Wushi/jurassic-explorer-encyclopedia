@@ -215,7 +215,7 @@ button { background: transparent; }
 .favorite-btn { min-width: 44px; }
 .favorite-btn[aria-pressed="true"], .favorite-btn[data-saved="true"] { background: var(--lime); border-color: #929a6a; }
 .star { font-size: 1.2rem; line-height: 1; }
-.empty-state, .error-state, .skeleton-card {
+.empty-state, .error-state {
   grid-column: 1 / -1;
   padding: 1.5rem;
   border: 1px solid var(--border);

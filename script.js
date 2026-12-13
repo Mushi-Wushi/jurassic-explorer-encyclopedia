@@ -44,21 +44,22 @@ const state = {
 document.addEventListener("DOMContentLoaded", init);
 
 async function init() {
-  bindEvents();
-  renderLoadingSkeletons(8);
-
   try {
     const response = await fetch("dinosaurs.json");
-    if (!response.ok) throw new Error("Could not load dinosaur data.");
+    if (!response.ok) throw new Error("Could not load specimen data.");
 
     const data = await response.json();
+    if (!Array.isArray(data) || data.length === 0) throw new Error("Specimen data is empty.");
     state.dinosaurs = data;
-
-    updateDisplay();
-    renderRoute();
-  } catch (error) {
-    showErrorState(error.message);
+  } catch {
+    showErrorState();
+    return;
   }
+
+  document.querySelector(".catalog-tools").hidden = false;
+  bindEvents();
+  updateDisplay();
+  renderRoute();
 }
 
 function bindEvents() {
@@ -256,13 +257,17 @@ function specimenMeasurement(dino) {
   return dino.lengthM == null ? "Body length uncertain" : "About " + meters.format(dino.lengthM) + " long";
 }
 
+function catalogName(dino) {
+  return dino.displayName || dino.name;
+}
+
 function createDinoCard(dino, inFavorites = false) {
   return `
     <article class="dino-card" data-era="${dino.period}">
       <img class="specimen-art" src="${dino.image}" alt="" loading="lazy">
       <header class="card-heading">
         <p class="eyebrow">${dino.period}</p>
-        <h3><a class="card-link" href="#specimen/${dino.id}">${dino.displayName || dino.name}<span aria-hidden="true">↗</span></a></h3>
+        <h3><a class="card-link" href="#specimen/${dino.id}">${catalogName(dino)}<span aria-hidden="true">↗</span></a></h3>
       </header>
       <p class="card-facts">${dino.diet} <span aria-hidden="true">/</span> ${specimenMeasurement(dino)}</p>
       <footer class="card-actions">
@@ -277,7 +282,7 @@ function createDinoCard(dino, inFavorites = false) {
 
 function renderFavorites() {
   const saved = state.dinosaurs.filter((dino) => state.favorites.includes(dino.id))
-    .sort((a, b) => a.name.localeCompare(b.name));
+    .sort((a, b) => catalogName(a).localeCompare(catalogName(b)));
   favoritesCount.textContent = saved.length + (saved.length === 1 ? " saved specimen" : " saved specimens");
   favoritesGrid.innerHTML = saved.length
     ? saved.map((dino) => createDinoCard(dino, true)).join("")
@@ -472,8 +477,8 @@ function sortDinosaurs(data) {
   const sorted = [...data];
   const sortValue = sortSelect.value;
 
-  if (sortValue === "name-asc") sorted.sort((a, b) => a.name.localeCompare(b.name));
-  if (sortValue === "name-desc") sorted.sort((a, b) => b.name.localeCompare(a.name));
+  if (sortValue === "name-asc") sorted.sort((a, b) => catalogName(a).localeCompare(catalogName(b)));
+  if (sortValue === "name-desc") sorted.sort((a, b) => catalogName(b).localeCompare(catalogName(a)));
   if (sortValue === "length-asc" || sortValue === "length-desc") {
     const direction = sortValue === "length-asc" ? 1 : -1;
     sorted.sort((a, b) => {
@@ -554,6 +559,7 @@ function toggleComparison(button) {
     keepAboveTray(button);
   } else {
     compareCount.textContent = "Tray full · replace or remove";
+    compareTray.classList.remove("pair-ready");
     compareStatus.textContent = "The tray is full. Remove or replace a specimen.";
     focusSlot(0);
   }
@@ -700,26 +706,15 @@ function resetFilters() {
   updateDisplay();
 }
 
-function renderLoadingSkeletons(count = 6) {
-  const skeletons = Array.from({ length: count }, () => {
-    return `
-      <article class="skeleton-card">
-        <div class="skeleton-img"></div>
-      </article>
-    `;
-  }).join("");
-
-  dinoGrid.innerHTML = skeletons;
-  resultsInfo.textContent = "Loading dinosaurs…";
-}
-
-function showErrorState(message) {
+function showErrorState() {
   dinoGrid.innerHTML = `
     <div class="error-state">
-      <h3>Could not load dinosaurs</h3>
-      <p>${message}</p>
-      <p>Tip: open the project using a local server instead of file://</p>
+      <h3>Could not load specimens</h3>
+      <p>Reload to try again. If you opened the HTML file directly, start the local server first.</p>
+      <button type="button" class="inline-reset-btn">Reload page</button>
     </div>
   `;
-  resultsInfo.textContent = "0 specimens";
+  dinoGrid.querySelector("button").addEventListener("click", () => window.location.reload());
+  resultsInfo.textContent = "Specimen data unavailable";
+  document.getElementById("catalog").scrollIntoView();
 }

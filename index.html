@@ -3,138 +3,153 @@ Jurassic Explorer Encyclopedia
 UI/UX + Code © 2026 John Fred B. Delos Santos
 Repo: https://github.com/Mushi-Wushi/
 -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="author" content="John Fred B. Delos Santos">
-	<meta name="description" content="Jurassic Explorer Encyclopedia — a field-guide style dinosaur browser built by John Fred B. Delos Santos.">
-	<title>Jurassic Explorer Encyclopedia</title>
-	<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="John Fred B. Delos Santos">
+  <meta name="description" content="Browse and compare Mesozoic specimens in a digital field guide.">
+  <title>Jurassic Explorer Encyclopedia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-	<header class="hero">
-		<div class="hero-inner">
-		<p class="hero-kicker">FIELD GUIDE</p>
-		<h1>Jurassic Explorer Encyclopedia</h1>
-		<p class="hero-sub">
-			Search, filter, compare, and favorite dinosaurs from the Mesozoic era.
-		</p>
-		</div>
-	</header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="m15 9-2 4-4 2 2-4Z"/></svg></span>
+        Jurassic Explorer
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#compare">Compare</a>
+        <a href="#favorites">Favorites</a>
+      </nav>
+    </div>
+  </header>
 
-	<main class="container">
-		<section class="controls" aria-label="Search and filters">
-			<div class="control control--search">
-				<label for="searchInput">Search</label>
-				<input
-					type="text"
-					id="searchInput"
-					placeholder="Search by name or description..."
-					aria-label="Search dinosaurs">
-			</div>
+  <main id="main" tabindex="-1">
+    <div id="catalogView">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">A Mesozoic field guide</p>
+            <h1 id="hero-title" tabindex="-1">Explore the age<br> of dinosaurs.</h1>
+            <p class="hero-description">A specimen catalog spanning the Triassic, Jurassic, and Cretaceous.</p>
+          </div>
+          <figure class="hero-plate">
+            <img src="assets/specimens/trex.png" alt="" fetchpriority="high">
+            <figcaption><a href="#specimen/trex">Tyrannosaurus rex <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+        </div>
+      </section>
 
-			<div class="control">
-				<label for="periodFilter">Period</label>
-				<select id="periodFilter" aria-label="Filter by period">
-					<option value="All">All Periods</option>
-					<option value="Triassic">Triassic</option>
-					<option value="Jurassic">Jurassic</option>
-					<option value="Cretaceous">Cretaceous</option>
-				</select>
-			</div>
+      <div class="container catalog-content">
+        <section id="catalog" aria-label="Specimen catalog">
+          <div class="catalog-heading">
+            <h2 tabindex="-1">Specimen catalog</h2>
+            <p id="resultsInfo" class="results-info" role="status">Loading specimens…</p>
+          </div>
 
-			<div class="control">
-				<label for="dietFilter">Diet</label>
-				<select id="dietFilter" aria-label="Filter by diet">
-					<option value="All">All Diets</option>
-					<option value="Carnivore">Carnivore</option>
-					<option value="Herbivore">Herbivore</option>
-					<option value="Omnivore">Omnivore</option>
-				</select>
-			</div>
+          <div class="catalog-tools" hidden>
+            <div class="periods" role="group" aria-label="Filter by period">
+              <button type="button" data-period="All" aria-pressed="true">All periods</button>
+              <button type="button" data-period="Triassic" aria-pressed="false">Triassic</button>
+              <button type="button" data-period="Jurassic" aria-pressed="false">Jurassic</button>
+              <button type="button" data-period="Cretaceous" aria-pressed="false">Cretaceous</button>
+            </div>
+            <div class="search-control">
+              <label class="sr-only" for="searchInput">Search specimens</label>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg>
+              <input type="search" id="searchInput" placeholder="Search specimens">
+            </div>
 
-			<div class="control">
-				<label for="sizeFilter">Size</label>
-				<select id="sizeFilter" aria-label="Filter by size">
-					<option value="All">All Sizes</option>
-					<option value="Small">Small</option>
-					<option value="Medium">Medium</option>
-					<option value="Large">Large</option>
-					<option value="Huge">Huge</option>
-				</select>
-			</div>
+            <details class="filter-menu">
+              <summary>Filters &amp; sort</summary>
+              <div class="filter-fields">
+                <label>Diet
+                  <select id="dietFilter">
+                    <option value="All">All diets</option>
+                    <option>Carnivore</option><option>Herbivore</option><option>Omnivore</option><option>Unknown</option>
+                  </select>
+                </label>
+                <label>Body-length class
+                  <select id="sizeFilter">
+                    <option value="All">All sizes</option>
+                    <option>Small</option><option>Medium</option><option>Large</option><option>Huge</option>
+                  </select>
+                </label>
+                <label>Sort by
+                  <select id="sortSelect">
+                    <option value="name-asc">Name A–Z</option>
+                    <option value="name-desc">Name Z–A</option>
+                    <option value="length-asc">Body length: shortest first</option>
+                    <option value="length-desc">Body length: longest first</option>
+                  </select>
+                </label>
+                <label class="favorites-toggle"><input type="checkbox" id="favoritesOnly"> Saved specimens only</label>
+              </div>
+            </details>
+          </div>
+          <div class="active-row">
+            <div id="activeFilters" class="active-filters"></div>
+            <button id="resetBtn" type="button" hidden>Clear filters</button>
+          </div>
+          <div id="dinoGrid" class="dino-grid"></div>
+        </section>
 
-			<div class="control">
-				<label for="sortSelect">Sort</label>
-				<select id="sortSelect" aria-label="Sort dinosaurs">
-					<option value="name-asc">Name A–Z</option>
-					<option value="name-desc">Name Z–A</option>
-					<option value="length-asc">Length ↑</option>
-					<option value="length-desc">Length ↓</option>
-				</select>
-			</div>
+      </div>
+    </div>
 
-			<div class="controls-hint">
-				Tip: Click <strong>Compare</strong> on cards to auto-fill A → B.
-			</div>
-		</section>
+    <section id="specimenView" class="container specimen-view" aria-labelledby="specimenTitle" hidden></section>
 
-		<section class="toolbar" aria-label="Results toolbar">
-			<div>
-				<p id="resultsInfo" class="results-info">Loading dinosaurs…</p>
-				<div id="activeFilters" class="active-filters" aria-live="polite"></div>
-			</div>
+    <section id="favoritesView" class="container favorites-view" aria-labelledby="favoritesTitle" hidden>
+      <a class="back-link" href="#catalog"><span aria-hidden="true">←</span> Specimen catalog</a>
+      <div class="favorites-heading">
+        <h1 id="favoritesTitle" tabindex="-1">Favorites</h1>
+        <p id="favoritesCount" class="results-info"></p>
+      </div>
+      <div class="favorites-feedback">
+        <p id="favoritesStatus" role="status"></p>
+        <button id="undoFavorite" type="button" hidden>Undo</button>
+      </div>
+      <div id="favoritesGrid" class="dino-grid"></div>
+    </section>
 
-			<div class="toolbar-actions">
-				<label class="favorites-toggle" for="favoritesOnly" title="Show only your starred dinosaurs">
-					<input type="checkbox" id="favoritesOnly">
-					<span>Favorites</span>
-				</label>
-				<button id="resetBtn" class="reset-btn" type="button">Clear filters</button>
-			</div>
-		</section>
+    <section id="compareView" class="container compare-view" aria-labelledby="compareTitle" hidden>
+      <a class="back-link" href="#catalog"><span aria-hidden="true">←</span> Specimen catalog</a>
+      <h1 id="compareTitle" tabindex="-1">Compare specimens</h1>
+      <div id="compareResult"></div>
+    </section>
 
-		<section class="compare-panel" aria-label="Compare dinosaurs">
-			<div class="compare-header">
-				<h2>Compare Two Dinosaurs</h2>
-				<p class="compare-sub">Select two specimens for a quick field comparison.</p>
-			</div>
+    <div id="compareStatus" class="sr-only" role="status"></div>
+    <section id="compareTray" class="compare-tray" aria-label="Comparison tray" hidden>
+      <div class="container tray-inner">
+        <div class="tray-heading">
+          <h2>Compare tray</h2>
+          <span id="compareCount"></span>
+        </div>
+        <div id="compareSlots" class="compare-slots"></div>
+        <a id="openCompare" class="open-compare" href="#compare" hidden>
+          <span class="pair-label">Compare pair</span><span class="tray-label">Review tray</span><span aria-hidden="true">↗</span>
+        </a>
+        <form id="comparePicker" class="compare-picker" hidden>
+          <label for="compareChoice">Choose a specimen</label>
+          <select id="compareChoice" required></select>
+          <button type="submit" id="confirmCompare">Add</button>
+          <button type="button" id="cancelCompare">Cancel</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
-			<div class="compare-controls">
-				<div class="control">
-					<label for="compareSelectA">Specimen A</label>
-					<select id="compareSelectA" aria-label="Select first dinosaur to compare">
-					<option value="">Choose Dinosaur A</option>
-					</select>
-				</div>
-
-				<div class="control">
-					<label for="compareSelectB">Specimen B</label>
-					<select id="compareSelectB" aria-label="Select second dinosaur to compare">
-					<option value="">Choose Dinosaur B</option>
-					</select>
-				</div>
-			</div>
-
-			<div id="compareResult" class="compare-result">
-				<p class="compare-placeholder">Choose two dinosaurs to compare.</p>
-			</div>
-		</section>
-
-		<section id="dinoGrid" class="dino-grid" aria-label="Dinosaur cards"></section>
-	</main>
-
-	<script src="script.js" defer></script>
-
-	<footer class="footer">
-		<p>
-			Designed with love by John Fred B. Delos Santos.<br>
-			Dataset and images were sourced from <a href="https://www.nhm.ac.uk/" target="_blank">Natural History Museum (UK)</a> and <a href="https://www.jurassicquest.com/" target="_blank">Jurassic Quest</a>.
-		</p>
-		<p>&copy; 2026</p>
-	</footer>
+  <footer class="site-footer">
+    <div class="container">
+      <span>Jurassic Explorer · John Fred B. Delos Santos</span>
+      <span><a href="SPECIMEN-REVIEW.md">Specimen sources and artwork credits</a></span>
+    </div>
+  </footer>
 </body>
 </html>

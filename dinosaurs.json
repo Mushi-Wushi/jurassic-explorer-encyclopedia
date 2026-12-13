@@ -5,11 +5,19 @@
 		"period": "Jurassic",
 		"diet": "Herbivore",
 		"size": "Small",
-		"length": 4.0,
-		"image": "assets/dinosaurs/agilisaurus.png",
-		"description": "A small Jurassic plant eater built for speed, with long lower legs that helped it run quickly while foraging.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"image": "assets/specimens/agilisaurus.jpg",
+		"description": "A small Jurassic plant eater from Sichuan, China, known from a nearly complete skeleton.",
+		"lengthM": 1.5,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/agilisaurus.html",
+		"artwork": {
+			"taxon": "Agilisaurus louderbacki",
+			"type": "Life reconstruction",
+			"credit": "Danny Cicchetti",
+			"sourceUrl": "https://commons.wikimedia.org/wiki/File:Agilisaurus_life_restoration.jpg",
+			"license": "CC BY-SA 4.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+		}
 	},
 	{
 		"id": "albertosaurus",
@@ -17,11 +25,19 @@
 		"period": "Cretaceous",
 		"diet": "Carnivore",
 		"size": "Large",
-		"length": 29.5,
-		"image": "assets/dinosaurs/albertosaurus.png",
+		"image": "assets/specimens/albertosaurus.png",
 		"description": "A close relative of Tyrannosaurus from Late Cretaceous Canada, lighter built but still a powerful meat eater.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 9,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/albertosaurus.html",
+		"artwork": {
+			"taxon": "Albertosaurus libratus",
+			"type": "Silhouette",
+			"credit": "Craig Dylke",
+			"sourceUrl": "https://www.phylopic.org/images/d7da9be9-fad6-4683-bf5e-bf7c951ee92c",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "allosaurus",
@@ -29,11 +45,19 @@
 		"period": "Jurassic",
 		"diet": "Carnivore",
 		"size": "Large",
-		"length": 31.8,
-		"image": "assets/dinosaurs/allosaurus.png",
+		"image": "assets/specimens/allosaurus.png",
 		"description": "A large Jurassic predator with strong jaws and sharp teeth, one of the top hunters of western North America.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 9.7,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/allosaurus.html",
+		"artwork": {
+			"taxon": "Allosaurus fragilis",
+			"type": "Silhouette",
+			"credit": "Tasman Dixon",
+			"sourceUrl": "https://www.phylopic.org/images/b8dfc9c4-26ca-4e25-b7b6-8bc483bd9be0",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "ankylosaurus",
@@ -41,11 +65,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 26.2,
-		"image": "assets/dinosaurs/ankylosaurus.png",
+		"image": "assets/specimens/ankylosaurus.png",
 		"description": "A heavily armoured Cretaceous herbivore covered in bony plates and defended by a powerful tail club.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 8,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html",
+		"artwork": {
+			"taxon": "Ankylosaurus magniventris",
+			"type": "Silhouette",
+			"credit": "Itai Fein",
+			"sourceUrl": "https://www.phylopic.org/images/8a8a2525-e97d-4505-8085-7958f8d36137",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "apatosaurus",
@@ -53,23 +85,40 @@
 		"period": "Jurassic",
 		"diet": "Herbivore",
 		"size": "Huge",
-		"length": 68.9,
-		"image": "assets/dinosaurs/apatosaurus.png",
+		"image": "assets/specimens/apatosaurus.png",
 		"description": "A gigantic long necked Jurassic sauropod that fed on vegetation and moved on four massive column like legs.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 21,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/apatosaurus.html",
+		"artwork": {
+			"taxon": "Apatosaurus ajax",
+			"type": "Silhouette",
+			"credit": "Danny Anduza",
+			"sourceUrl": "https://www.phylopic.org/images/5f5acec8-704e-49c4-bcd5-d827283a4998",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "aviatyrannis",
 		"name": "Aviatyrannis",
 		"period": "Jurassic",
-		"diet": "Carnivore",
+		"diet": "Unknown",
 		"size": "Small",
-		"length": 3.3,
-		"image": "assets/dinosaurs/aviatyrannis.png",
-		"description": "A tiny early tyrannosauroid from the Jurassic of Europe, an early relative on the tyrannosaur family line.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"image": "assets/specimens/aviatyrannis.png",
+		"description": "A small Late Jurassic theropod known from fragmentary fossils from Portugal. Originally described as a tyrannosauroid, it has also been proposed as an early ornithomimosaur.",
+		"lengthM": 1,
+		"source": "Jurassic Quest",
+		"sourceUrl": "https://www.jurassicquest.com/dinodirectory/aviatyrannis",
+		"researchUrl": "https://www.nature.com/articles/s41598-023-40804-3",
+		"artwork": {
+			"taxon": "Aviatyrannis jurassica",
+			"type": "Silhouette",
+			"credit": "Iain Reid",
+			"sourceUrl": "https://www.phylopic.org/images/c557874a-1438-4189-b364-1bb0db13effe",
+			"license": "CC BY 3.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+		}
 	},
 	{
 		"id": "brachiosaurus",
@@ -77,11 +126,19 @@
 		"period": "Jurassic",
 		"diet": "Herbivore",
 		"size": "Huge",
-		"length": 72.2,
-		"image": "assets/dinosaurs/brachiosaurus.png",
+		"image": "assets/specimens/brachiosaurus.png",
 		"description": "A towering Jurassic sauropod with longer forelimbs, adapted for browsing high leaves from tall trees.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 22,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/Brachiosaurus.html",
+		"artwork": {
+			"taxon": "Brachiosaurus altithorax",
+			"type": "Silhouette",
+			"credit": "Amy Beauvois",
+			"sourceUrl": "https://www.phylopic.org/images/2003b4f6-7b8d-4c98-9797-1aca028dc2ac",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "carnotaurus",
@@ -89,11 +146,19 @@
 		"period": "Cretaceous",
 		"diet": "Carnivore",
 		"size": "Large",
-		"length": 26.2,
-		"image": "assets/dinosaurs/carnotaurus.png",
-		"description": "A Late Cretaceous carnivore with distinctive brow horns and a deep skull, likely built for quick strikes.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/carnotaurus.png",
+		"description": "A Late Cretaceous meat eater from Argentina with distinctive horns above its eyes and very short forelimbs.",
+		"lengthM": 8,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/carnotaurus.html",
+		"artwork": {
+			"taxon": "Carnotaurus sastrei",
+			"type": "Silhouette",
+			"credit": "thetruespinofanboi",
+			"sourceUrl": "https://www.phylopic.org/images/07ac345a-7b69-4f99-a3fd-84b4d08fcd80",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "caudipteryx",
@@ -101,11 +166,19 @@
 		"period": "Cretaceous",
 		"diet": "Omnivore",
 		"size": "Small",
-		"length": 3.3,
-		"image": "assets/dinosaurs/caudipteryx.png",
-		"description": "A small feathered theropod from Early Cretaceous China with a fan of tail feathers and an omnivorous diet.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/caudipteryx.png",
+		"description": "A small feathered theropod from Early Cretaceous China. Its fossils preserve a fan of tail feathers and stones it swallowed, which may have helped grind food.",
+		"lengthM": 1,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/caudipteryx.html",
+		"artwork": {
+			"taxon": "Caudipteryx zoui",
+			"type": "Silhouette",
+			"credit": "Scott Hartman",
+			"sourceUrl": "https://www.phylopic.org/images/44f92120-e7ea-442c-b70e-4b4cb8515f8c",
+			"license": "CC BY 3.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+		}
 	},
 	{
 		"id": "compsognathus",
@@ -113,35 +186,59 @@
 		"period": "Jurassic",
 		"diet": "Carnivore",
 		"size": "Small",
-		"length": 2.3,
-		"image": "assets/dinosaurs/compsognathus.png",
-		"description": "A chicken sized Jurassic hunter that ran on slender legs and fed on small animals such as lizards and insects.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/compsognathus.png",
+		"description": "A small Jurassic predator with slender hind limbs. A fossil preserves the remains of a lizard it had eaten.",
+		"lengthM": 0.7,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/compsognathus.html",
+		"artwork": {
+			"taxon": "Compsognathus longipes",
+			"type": "Silhouette",
+			"credit": "Marie Aimée ALLARD",
+			"sourceUrl": "https://www.phylopic.org/images/67970430-fb1c-467e-aab1-1c47cfb6aefc",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "dilophosaurus",
 		"name": "Dilophosaurus",
 		"period": "Jurassic",
 		"diet": "Carnivore",
-		"size": "Medium",
-		"length": 23.0,
-		"image": "assets/dinosaurs/dilophosaurus.png",
-		"description": "An Early Jurassic carnivore known for a pair of thin head crests, likely used for display.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"size": "Large",
+		"image": "assets/specimens/dilophosaurus.png",
+		"description": "An Early Jurassic carnivore from what is now North America. It had two thin crests on its head, possibly used for display.",
+		"lengthM": 7,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/Dilophosaurus",
+		"artwork": {
+			"taxon": "Dilophosaurus wetherilli",
+			"type": "Silhouette",
+			"credit": "Marie Aimée ALLARD",
+			"sourceUrl": "https://www.phylopic.org/images/36b898fe-0812-4832-8e6e-a5b2f26ee113",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "dracorex",
 		"name": "Dracorex",
 		"period": "Cretaceous",
-		"diet": "Omnivore",
+		"diet": "Herbivore",
 		"size": "Medium",
-		"length": 10.0,
-		"image": "assets/dinosaurs/dracorex.png",
-		"description": "A dome headed dinosaur with a spiky skull, sometimes suggested to represent a juvenile form of related species.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"image": "assets/specimens/dracorex.png",
+		"description": "A Late Cretaceous fossil named for its flat, spiky skull. Some researchers interpret it as a young Pachycephalosaurus.",
+		"lengthM": 4,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/dracorex.html",
+		"artwork": {
+			"taxon": "Dracorex hogwartsia",
+			"type": "Life reconstruction",
+			"credit": "Connor Ashbridge",
+			"sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracorex_hogwartsia.png",
+			"license": "CC BY 4.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+		}
 	},
 	{
 		"id": "giganotosaurus",
@@ -149,11 +246,19 @@
 		"period": "Cretaceous",
 		"diet": "Carnivore",
 		"size": "Huge",
-		"length": 42.7,
-		"image": "assets/dinosaurs/giganotosaurus.png",
+		"image": "assets/specimens/giganotosaurus.png",
 		"description": "A huge Cretaceous theropod from South America, longer than many predators and adapted for hunting large prey.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 13,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/giganotosaurus.html",
+		"artwork": {
+			"taxon": "Giganotosaurus carolinii",
+			"type": "Silhouette",
+			"credit": "Tasman Dixon",
+			"sourceUrl": "https://www.phylopic.org/images/cf75413c-6985-400e-9389-81d7007e5d91",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "iguanodon",
@@ -161,11 +266,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Huge",
-		"length": 32.8,
-		"image": "assets/dinosaurs/iguanodon.png",
+		"image": "assets/specimens/iguanodon.png",
 		"description": "A large Early Cretaceous plant eater with a beak and strong limbs, capable of walking on two or four legs.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 10,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/iguanodon.html",
+		"artwork": {
+			"taxon": "Iguanodon bernissartensis",
+			"type": "Silhouette",
+			"credit": "Tasman Dixon",
+			"sourceUrl": "https://www.phylopic.org/images/0fd97fa9-7d64-4a36-b713-a72e073866f7",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "ouranosaurus",
@@ -173,11 +286,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 23.0,
-		"image": "assets/dinosaurs/ouranosaurus.png",
-		"description": "An Early Cretaceous plant eater with tall back spines, possibly used for display and body temperature regulation.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/ouranosaurus.png",
+		"description": "An Early Cretaceous plant eater from Niger with long spines along its back. Their function is uncertain.",
+		"lengthM": 7,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/ouranosaurus.html",
+		"artwork": {
+			"taxon": "Ouranosaurus nigeriensis",
+			"type": "Silhouette",
+			"credit": "Tasman Dixon",
+			"sourceUrl": "https://www.phylopic.org/images/2d16ee00-8793-4c02-8208-94ed13b35dfe",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "pachycephalosaurus",
@@ -185,11 +306,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Medium",
-		"length": 9.8,
-		"image": "assets/dinosaurs/pachycephalosaurus.png",
-		"description": "A Late Cretaceous herbivore famous for its thick domed skull, likely used in display and head to head pushing.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/pachycephalosaurus.png",
+		"description": "A Late Cretaceous dinosaur with a thick bony dome on its skull. Researchers have proposed several uses for the dome, including display and combat.",
+		"lengthM": 3,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.html",
+		"artwork": {
+			"taxon": "Pachycephalosaurus wyomingensis",
+			"type": "Silhouette",
+			"credit": "Emily Willoughby",
+			"sourceUrl": "https://www.phylopic.org/images/6105ff49-0bd0-477c-8bef-41b0c39fdca9",
+			"license": "CC BY-SA 3.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+		}
 	},
 	{
 		"id": "parasaurolophus",
@@ -197,11 +326,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 29.5,
-		"image": "assets/dinosaurs/parasaurolophus.png",
-		"description": "A duck billed dinosaur with a long hollow crest that may have helped produce low calls for herd communication.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/parasaurolophus.png",
+		"description": "A Late Cretaceous duck-billed dinosaur with a hollow crest. The crest may have helped it produce low calls.",
+		"lengthM": 9,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html?pubDate=20250613",
+		"artwork": {
+			"taxon": "Parasaurolophus",
+			"type": "Silhouette",
+			"credit": "Olof Moleman",
+			"sourceUrl": "https://www.phylopic.org/images/3754ed02-676e-4044-9f8a-e44beea4851c",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "plateosaurus",
@@ -209,47 +346,81 @@
 		"period": "Triassic",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 23.0,
-		"image": "assets/dinosaurs/plateosaurus.png",
+		"image": "assets/specimens/plateosaurus.png",
 		"description": "A Triassic long necked plant eater and one of the larger animals of its time, able to browse a wide range of plants.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 7,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/plateosaurus.html",
+		"artwork": {
+			"taxon": "Plateosaurus",
+			"type": "Silhouette",
+			"credit": "Jack Mayer Wood",
+			"sourceUrl": "https://www.phylopic.org/images/23027ce7-713d-4c28-97e2-aec0219266df",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "pteranodon",
 		"name": "Pteranodon",
 		"period": "Cretaceous",
 		"diet": "Carnivore",
-		"size": "Large",
-		"length": 20.0,
-		"image": "assets/dinosaurs/pteranodon.png",
-		"description": "A large toothless pterosaur with a head crest that likely soared over coastal waters and fed mainly on fish.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"size": null,
+		"image": "assets/specimens/pteranodon.png",
+		"description": "A Late Cretaceous pterosaur with a toothless beak and a long head crest. It likely fed mainly on fish. The measurement is wingspan.",
+		"lengthM": null,
+		"wingspanM": 6,
+		"source": "American Museum of Natural History",
+		"sourceUrl": "https://www.amnh.org/explore/ology/paleontology/pterosaurs-the-card-game/meet-the-pterosaurs",
+		"artwork": {
+			"taxon": "Pteranodon longiceps",
+			"type": "Silhouette",
+			"credit": "Scott Hartman",
+			"sourceUrl": "https://www.phylopic.org/images/0433aae5-9d7b-4a19-9de3-767c38ed9412",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "pterodactylus",
 		"name": "Pterodactylus",
 		"period": "Jurassic",
 		"diet": "Carnivore",
-		"size": "Small",
-		"length": 3.5,
-		"image": "assets/dinosaurs/pterodactylus.png",
-		"description": "A small Jurassic pterosaur with a long beak, one of the classic early flying reptiles from Europe.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"size": null,
+		"image": "assets/specimens/pterodactylus.png",
+		"description": "A small Late Jurassic pterosaur known from fossils found in Germany. The measurement is wingspan.",
+		"lengthM": null,
+		"wingspanM": 1.5,
+		"source": "American Museum of Natural History",
+		"sourceUrl": "https://www.amnh.org/explore/ology/paleontology/pterosaurs-the-card-game/meet-the-pterosaurs",
+		"artwork": {
+			"taxon": "Pterodactylus antiquus",
+			"type": "Silhouette",
+			"credit": "Gareth Monger",
+			"sourceUrl": "https://www.phylopic.org/images/02651c35-768e-4570-9bad-90cac6911b52",
+			"license": "CC BY 3.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+		}
 	},
 	{
 		"id": "siats",
 		"name": "Siats",
 		"period": "Cretaceous",
 		"diet": "Carnivore",
-		"size": "Huge",
-		"length": 38.0,
-		"image": "assets/dinosaurs/siats.png",
-		"description": "A massive mid Cretaceous predator from North America, named after a monster in Ute mythology and likely a top hunter.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"size": null,
+		"image": "assets/specimens/siats.png",
+		"description": "A large predator from what is now Utah, about 98 million years ago. The Field Museum estimates the known individual exceeded about 9 m in length. Adult length remains uncertain.",
+		"lengthM": null,
+		"source": "Field Museum",
+		"sourceUrl": "https://www.fieldmuseum.org/blog/dominant-dinosaur-lived-t-rex-discovered",
+		"artwork": {
+			"taxon": "Siats meekerorum",
+			"type": "Silhouette",
+			"credit": "Beagliam",
+			"sourceUrl": "https://www.phylopic.org/images/0535982f-91e5-4587-80bd-e94b95997819",
+			"license": "CC BY 4.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+		}
 	},
 	{
 		"id": "spinosaurus",
@@ -257,11 +428,19 @@
 		"period": "Cretaceous",
 		"diet": "Carnivore",
 		"size": "Huge",
-		"length": 45.9,
-		"image": "assets/dinosaurs/spinosaurus.png",
-		"description": "A long snouted Cretaceous predator with tall back spines, often linked with fish eating and a semi aquatic lifestyle.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/spinosaurus.png",
+		"description": "A Late Cretaceous predator with a long snout and a sail on its back. Its diet included fish. How much time it spent swimming remains debated.",
+		"lengthM": 14,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/Spinosaurus.html",
+		"artwork": {
+			"taxon": "Spinosaurus aegyptiacus",
+			"type": "Silhouette",
+			"credit": "Tasman Dixon",
+			"sourceUrl": "https://www.phylopic.org/images/a6bedf44-cf1c-4a92-b90c-2a16bd7ca6b2",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "stegosaurus",
@@ -269,11 +448,19 @@
 		"period": "Jurassic",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 29.5,
-		"image": "assets/dinosaurs/stegosaurus.png",
-		"description": "A Jurassic herbivore with tall back plates and tail spikes, with plates likely used for display.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/stegosaurus.png",
+		"description": "A Late Jurassic plant eater with back plates and a spiked tail. The plates may have been used for display, but their function remains uncertain.",
+		"lengthM": 9,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/Stegosaurus.html",
+		"artwork": {
+			"taxon": "Stegosaurus stenops",
+			"type": "Silhouette",
+			"credit": "Olivia Binfield",
+			"sourceUrl": "https://www.phylopic.org/images/429d71d8-2940-449b-838b-a5b7f1733eba",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "styracosaurus",
@@ -281,11 +468,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 18.0,
-		"image": "assets/dinosaurs/styracosaurus.png",
+		"image": "assets/specimens/styracosaurus.png",
 		"description": "A horned Cretaceous dinosaur with a long nose horn and dramatic spikes around its frill.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 5.5,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/styracosaurus.html",
+		"artwork": {
+			"taxon": "Styracosaurus albertensis",
+			"type": "Silhouette",
+			"credit": "Craig Dylke",
+			"sourceUrl": "https://www.phylopic.org/images/b5131da6-f158-46bd-812d-5cda4a0a2254",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "titanoceratops",
@@ -293,11 +488,19 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 22.3,
-		"image": "assets/dinosaurs/titanoceratops.png",
-		"description": "A large horned dinosaur known from a huge skull, sometimes argued to be a very large Pentaceratops.",
-		"lengthUnit": "ft",
-		"lengthSource": "JurassicQuest"
+		"image": "assets/specimens/titanoceratops.png",
+		"description": "A huge horned skull and partial skeleton from the Late Cretaceous of New Mexico. Researchers disagree on whether the fossils represent a distinct genus or a large Pentaceratops.",
+		"lengthM": 6.8,
+		"source": "Jurassic Quest",
+		"sourceUrl": "https://www.jurassicquest.com/dinodirectory/titanoceratops",
+		"artwork": {
+			"taxon": "Titanoceratops ouranos",
+			"type": "Silhouette",
+			"credit": "Nobu Tamura (modified by T. Michael Keesey)",
+			"sourceUrl": "https://www.phylopic.org/images/a2a5e9a6-2fd5-4f98-8c2a-79d8aecda9dc",
+			"license": "CC BY-SA 3.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+		}
 	},
 	{
 		"id": "triceratops",
@@ -305,24 +508,40 @@
 		"period": "Cretaceous",
 		"diet": "Herbivore",
 		"size": "Large",
-		"length": 29.5,
-		"image": "assets/dinosaurs/triceratops.png",
-		"description": "An iconic three horned Cretaceous herbivore with a large frill and a strong beak for tough plants.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"image": "assets/specimens/triceratops.png",
+		"description": "A Late Cretaceous plant eater with three horns, a broad neck frill and a strong beak.",
+		"lengthM": 9,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+		"artwork": {
+			"taxon": "Triceratops horridus",
+			"type": "Silhouette",
+			"credit": "Danny Anduza",
+			"sourceUrl": "https://www.phylopic.org/images/075de9e2-1b71-49d3-8d22-9eb2a78248e4",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "trex",
-		"name": "Tyrannosaurus Rex",
-		"displayName": "T. Rex",
+		"name": "Tyrannosaurus rex",
+		"displayName": "T. rex",
 		"period": "Cretaceous",
 		"diet": "Carnivore",
-		"size": "Large",
-		"length": 39.4,
-		"image": "assets/dinosaurs/trex.png",
-		"description": "A Late Cretaceous apex predator with a huge skull and bone crushing teeth, built for powerful bites.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"size": "Huge",
+		"image": "assets/specimens/trex.png",
+		"description": "A Late Cretaceous predator with a massive skull and teeth that could crush bone.",
+		"lengthM": 12,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+		"artwork": {
+			"taxon": "Tyrannosaurus rex",
+			"type": "Silhouette",
+			"credit": "artrociraptor",
+			"sourceUrl": "https://www.phylopic.org/images/0c393043-8916-49b7-95df-5216285e7d17",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	},
 	{
 		"id": "velociraptor",
@@ -330,10 +549,18 @@
 		"period": "Cretaceous",
 		"diet": "Carnivore",
 		"size": "Small",
-		"length": 5.9,
-		"image": "assets/dinosaurs/velociraptor.png",
+		"image": "assets/specimens/velociraptor.png",
 		"description": "A small dromaeosaur from Late Cretaceous Mongolia with a curved sickle claw and an agile hunting style.",
-		"lengthUnit": "ft",
-		"lengthSource": "NHM"
+		"lengthM": 1.8,
+		"source": "Natural History Museum",
+		"sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html",
+		"artwork": {
+			"taxon": "Velociraptor mongoliensis",
+			"type": "Silhouette",
+			"credit": "Richard Rich",
+			"sourceUrl": "https://www.phylopic.org/images/8d1c194f-3bf7-4114-a32e-5b895167a017",
+			"license": "CC0 1.0",
+			"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+		}
 	}
 ]
